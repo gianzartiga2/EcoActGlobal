@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoActGlobal - Climate Change Mitigation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" >
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>EcoActGlobal</span>
+            </div>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-overlay"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">What is Climate Change?</h1>
+                <p class="hero-description">
+                    long-term, significant shifts in global or regional weather patterns and average temperatures, persisting for decades or longer. While natural causes exist, human activities primarily burning fossil fuels since the 1800s are the main drivers, raising temperatures by releasing heat-trapping greenhouse gases.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                        Learn More
+                    </button>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        Contact Us
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/Climate change.webp" alt="Climate Change">
+            </div>
+        </div>
+    </section>
+
+    <!-- Cause and Effect Section -->
+    <section id="cause-effect" class="cause-effect">
+        <div class="container">
+            <h2 class="section-title">Causes & Effects</h2>
+            <p class="section-subtitle">Understanding the relationship between human actions and climate impacts</p>
+            
+            <div class="cause-effect-list">
+                <!-- Cause 1 -->
+                <div class="cause-effect-card">
+                    <div class="card-icon">
+                        <img src="icons/industry-solid.png" alt="Industrial Emissions icon">
+                    </div>
+                    <h3 class="card-title">Industrial Emissions</h3>
+                </div>
+
+                <!-- Effect 1 -->
+                <div class="cause-effect-card">
+                    <div class="card-icon">
+                        <img src="icons/temperature-high-solid.png" alt="Rising Temperatures icon">
+                    </div>
+                    <h3 class="card-title">Rising Temperatures</h3>
+                </div>
+
+                <!-- Cause 2 -->
+                <div class="cause-effect-card">
+                    <div class="card-icon">
+                        <img src="icons/tree-solid.png" alt="Deforestation icon">
+                    </div>
+                    <h3 class="card-title">Deforestation</h3>
+                </div>
+
+                <!-- Effect 2 -->
+                <div class="cause-effect-card">
+                    <div class="card-icon">
+                        <img src="icons/water-solid.png" alt="Sea Level Rise icon">
+                    </div>
+                    <h3 class="card-title">Sea Level Rise</h3>
+                </div>
+
+                <!-- Cause 3 -->
+                <div class="cause-effect-card">
+                    <div class="card-icon">
+                        <img src="icons/car-side-solid.png" alt="Transportation Emissions icon">
+                    </div>
+                    <h3 class="card-title">Transportation Emissions</h3>
+                </div>
+
+                <!-- Effect 3 -->
+                <div class="cause-effect-card">
+                    <div class="card-icon">
+                        <img src="icons/cloud-bolt-solid.png" alt="Extreme Weather icon">
+                    </div>
+                    <h3 class="card-title">Extreme Weather</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Our Projects</h2>
+            <p class="section-subtitle">Discover the initiatives making a real difference</p>
+            
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card" role="button" tabindex="0" aria-label="Open Renewable Energy Initiative project details">
+                    <div class="project-image">
+                        <img src="images/img1.jpg" alt="Renewable Energy Initiative">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Transitioning to Renewable Energy</h3>
+                        <p class="project-description">
+                            The burning of fossil fuels (coal, oil, and gas) for electricity and heat is the largest source of global emissions. Mitigation through renewable energy involves shifting the world’s power grids to "clean" sources that do not emit carbon dioxide.
+                        </p>
+                        <a href="#" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card" role="button" tabindex="0" aria-label="Open Reforestation Program project details">
+                    <div class="project-image">
+                        <img src="images/img2.jpg" alt="energy efficiency">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Energy Efficiency</h3>
+                        <p class="project-description">
+                            Improving energy efficiency means using less energy to perform the same tasks, thereby reducing energy waste. It is a key component of sustainable development and plays a crucial role in lowering greenhouse gas emissions, reducing energy costs, and conserving natural resources.
+                        </p>
+                        <a href="#" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card" role="button" tabindex="0" aria-label="Open Ocean Conservation project details">
+                    <div class="project-image">
+                        <img src="images/img3.webp" alt="Ocean Conservation">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Ocean Conservation</h3>
+                        <p class="project-description">
+                            Protecting marine ecosystems and reducing plastic pollution in our oceans for a healthier blue planet.....
+                        </p>
+                        <a href="#" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Our Mission</h2>
+                    <p class="about-description">
+                        EcoActGlobal is dedicated to combating climate change through innovative solutions, community engagement, and sustainable practices. We believe that by working together, we can create meaningful change and build a more sustainable future for our planet.
+                    </p>
+                    <p class="about-description">
+                        Our goals include reducing carbon emissions, promoting renewable energy, protecting biodiversity, and empowering communities to take action. We partner with organizations, governments, and individuals worldwide to implement impactful climate mitigation strategies.
+                    </p>
+                    <p class="about-description">
+                        Every action counts. Whether you're supporting renewable energy, planting trees, or reducing your carbon footprint, you're part of the solution. Join thousands of climate advocates today and make a difference.
+                    </p>
+                </div>
+                <!--<div class="about-stats">
+                    <div class="stat-box">
+                        <h3>50M+</h3>
+                        <p>Trees Planted</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>150K+</h3>
+                        <p>Supporters</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>75+</h3>
+                        <p>Countries</p>
+                    </div>
+                </div>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Join the movement and help us create a sustainable future</p>
+            
+            <div class="contact-content">
+                <div class="contact-box">
+                    <img src="icons/envelope-solid.png" alt="Email icon" class="contact-icon">
+                    <h3>Email Us</h3>
+                    <p>ecoactglobal@gmail.com</p>
+                </div>
+                <div class="contact-box">
+                    <img src="icons/phone-solid.png" alt="Phone icon" class="contact-icon">
+                    <h3>Call Us</h3>
+                    <p>+63 912 345 6789</p>
+                </div>
+                <div class="contact-box">
+                    <img src="icons/location-dot-solid.png" alt="Location icon" class="contact-icon">
+                    <h3>Visit Us</h3>
+                    <p>Samar State University, Catbalogan City, Samar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h4>EcoActGlobal</h4>
+                <p>Working towards a sustainable future for all.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EcoActGlobal. All rights reserved. | Committed to Climate Change Mitigation</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <div class="modal-image">
+                    <img id="modal-project-image" src="images/img1.jpg" alt="Project preview">
+                </div>
+                <h2 id="modal-title">Project Title</h2>
+            </div>
+            <div class="modal-body">
+                <p id="modal-description">Project description goes here.</p>
+                <div class="modal-details">
+                    <h3>Project Details</h3>
+                    <p>This is a detailed description of the project, including goals, impact, and how you can get involved.</p>
+                    <ul>
+                        <li>Key objective 1</li>
+                        <li>Key objective 2</li>
+                        <li>Key objective 3</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cause and Effect Modal -->
+    <div id="ce-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="ce-close">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon-large">
+                    <img id="ce-modal-icon" src="icons/industry-solid.png" alt="Industrial Emissions icon">
+                </div>
+                <h2 id="ce-modal-title">Cause/Effect Title</h2>
+            </div>
+            <div class="modal-body">
+                <p id="ce-modal-description">Description goes here.</p>
+                <div class="modal-details">
+                    <h3>Impact & Information</h3>
+                    <p id="ce-modal-details">Detailed information about this cause or effect.</p>
+                    <ul id="ce-modal-list">
+                        <li>Key point 1</li>
+                        <li>Key point 2</li>
+                        <li>Key point 3</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
